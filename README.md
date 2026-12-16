@@ -1,0 +1,20 @@
+# Vesper Theme
+
+## Color Palette
+
+| Name | Hex | Role |
+|---|---:|---|
+| `bg0` | `#12111A` | main background |
+| `bg1` | `#181725` | panels / windows |
+| `bg2` | `#222033` | elevated surfaces |
+| `bg3` | `#2D2A42` | borders / selection |
+| `fg0` | `#E7E4F5` | main text |
+| `fg1` | `#C8C2DE` | secondary text |
+| `fg2` | `#9088A8` | muted text / comments |
+| `accent` | `#A5B4FC` | **primary periwinkle accent** |
+| `accent2` | `#C4B5FD` | secondary lavender accent |
+| `cyan` | `#89DCEB` | info / alt accent |
+| `green` | `#A6E3A1` | success |
+| `yellow` | `#F9E2AF` | warning |
+| `orange` | `#FAB387` | strong warning / special |
+| `red` | `#F38BA8` | error |

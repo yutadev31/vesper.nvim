@@ -62,7 +62,56 @@ local groups = {
   ["@variable.builtin"] = { link = "Special" },
   ["@variable.parameter"] = { fg = c.fg1 },
   ["@variable.member"] = { fg = c.accent2 },
+  ["@module"] = { fg = c.cyan },
+  ["@module.builtin"] = { link = "@variable.builtin" },
+  ["@constant.builtin"] = { link = "@variable.builtin" },
+  ["@attribute"] = { fg = c.yellow },
+
+  ["@string.regexp"] = { fg = c.cyan },
+  ["@string.escape"] = { fg = c.orange, bold = true },
+  ["@string.special"] = { link = "Special" },
+  ["@string.special.url"] = { link = "Underlined" },
   ["@punctuation"] = { link = "Delimiter" },
+  ["@punctuation.special"] = { link = "Special" },
+
+  ["@function"] = { link = "Function" },
+  ["@function.builtin"] = { fg = c.cyan },
+  ["@function.macro"] = { link = "PreProc" },
+  ["@function.method"] = { link = "@function" },
+  ["@constructor"] = { link = "Type" },
+  ["@type"] = { link = "Type" },
+  ["@type.builtin"] = { fg = c.cyan, italic = true },
+  ["@type.definition"] = { fg = c.cyan, bold = true },
+  ["@keyword"] = { link = "Statement" },
+  ["@keyword.operator"] = { link = "Operator" },
+  ["@keyword.import"] = { link = "PreProc" },
+  ["@keyword.return"] = { fg = c.accent2, bold = true },
+  ["@keyword.exception"] = { fg = c.red },
+  ["@keyword.directive"] = { link = "PreProc" },
+
+  ["@comment.documentation"] = { fg = c.fg1, italic = true },
+  ["@comment.error"] = { fg = c.red, bold = true },
+  ["@comment.warning"] = { fg = c.orange, bold = true },
+  ["@comment.todo"] = { link = "Todo" },
+  ["@comment.note"] = { fg = c.cyan, bold = true },
+
+  ["@markup.heading"] = { link = "Title" },
+  ["@markup.heading.2"] = { fg = c.accent2, bold = true },
+  ["@markup.strong"] = { bold = true },
+  ["@markup.italic"] = { italic = true },
+  ["@markup.strikethrough"] = { strikethrough = true },
+  ["@markup.underline"] = { underline = true },
+  ["@markup.quote"] = { link = "Comment" },
+  ["@markup.link"] = { fg = c.accent },
+  ["@markup.link.url"] = { link = "Underlined" },
+  ["@markup.raw"] = { fg = c.green },
+  ["@markup.list"] = { fg = c.accent2 },
+  ["@markup.list.checked"] = { fg = c.green },
+  ["@markup.list.unchecked"] = { fg = c.fg2 },
+
+  ["@tag"] = { fg = c.accent },
+  ["@tag.attribute"] = { fg = c.accent2 },
+  ["@tag.delimiter"] = { link = "Delimiter" },
 
   DiffAdd = { fg = c.green, bg = c.bg1 },
   DiffChange = { bg = c.bg2 },
@@ -95,6 +144,7 @@ local terminal = {
   c.fg2, c.red, c.green, c.yellow, c.accent, c.accent2, c.cyan, c.fg0,
 }
 
+
 function M.load()
   vim.o.background = "dark"
   vim.cmd("highlight clear")
@@ -112,6 +162,10 @@ function M.load()
   for index, color in ipairs(terminal) do
     vim.g["terminal_color_" .. (index - 1)] = color
   end
+end
+
+function M.setup()
+  M.load()
 end
 
 return M

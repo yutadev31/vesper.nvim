@@ -31,3 +31,14 @@ vim.cmd.colorscheme("vesper")
 
 After updating `colors.json`, run `bash scripts/generate.sh` to regenerate both
 the Neovim palette and the Alacritty theme.
+
+### lualine
+
+With [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) installed,
+select the Vesper theme in your lualine setup.
+
+```lua
+require("lualine").setup({
+  options = { theme = "vesper" },
+})
+```

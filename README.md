@@ -40,9 +40,13 @@ require("lualine").setup({
 })
 ```
 
+## Alacritty
+
+Theme file: [extra/alacritty/vesper.toml](extra/alacritty/vesper.toml).
+
 ## Herdr
 
-Copy the settings from [herdr/vesper.toml](herdr/vesper.toml) into
+Copy the settings from [extra/herdr/vesper.toml](extra/herdr/vesper.toml) into
 `~/.config/herdr/config.toml`. If you already have a `[theme.custom]` table,
 merge the color entries into it.
 

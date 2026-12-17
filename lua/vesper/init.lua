@@ -8,6 +8,7 @@ local groups = {
   (require("vesper.groups.oil")),
   (require("vesper.groups.neogit")),
   (require("vesper.groups.navic")),
+  (require("vesper.groups.snacks")),
 }
 
 local terminal = {

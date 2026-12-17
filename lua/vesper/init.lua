@@ -6,6 +6,7 @@ local groups = {
   (require("vesper.groups.core")),
   (require("vesper.groups.treesitter")),
   (require("vesper.groups.oil")),
+  (require("vesper.groups.neogit")),
 }
 
 local terminal = {

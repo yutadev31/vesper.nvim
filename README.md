@@ -29,9 +29,6 @@ vim.opt.termguicolors = true
 vim.cmd.colorscheme("vesper")
 ```
 
-After updating `colors.json`, run `bash scripts/generate.sh` to regenerate both
-the Neovim palette and the Alacritty theme.
-
 ### lualine
 
 With [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) installed,
@@ -42,3 +39,14 @@ require("lualine").setup({
   options = { theme = "vesper" },
 })
 ```
+
+## Herdr
+
+Copy the settings from [herdr/vesper.toml](herdr/vesper.toml) into
+`~/.config/herdr/config.toml`. If you already have a `[theme.custom]` table,
+merge the color entries into it.
+
+## Regenerating themes
+
+After updating `colors.json`, run `bash scripts/generate.sh` to regenerate
+the Neovim palette and the Alacritty and Herdr themes.

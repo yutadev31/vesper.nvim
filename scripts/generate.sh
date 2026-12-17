@@ -34,6 +34,10 @@ for generator in "${generators[@]}"; do
 
     if [[ "$target" == neovim ]]; then
         generate_theme "$generator" "$repo_dir/lua/vesper/palette.lua"
+    elif [[ "$target" == btop ]]; then
+        generate_theme "$generator" "$repo_dir/extra/btop/vesper.theme"
+    elif [[ "$target" == rofi ]]; then
+        generate_theme "$generator" "$repo_dir/extra/rofi/vesper.rasi"
     else
         generate_theme "$generator" "$repo_dir/extra/$target/vesper.toml"
     fi

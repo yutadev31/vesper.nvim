@@ -50,7 +50,19 @@ Copy the settings from [extra/herdr/vesper.toml](extra/herdr/vesper.toml) into
 `~/.config/herdr/config.toml`. If you already have a `[theme.custom]` table,
 merge the color entries into it.
 
+## rofi
+
+Use [extra/rofi/vesper.rasi](extra/rofi/vesper.rasi) with
+`rofi -show drun -theme /path/to/vesper.rasi`, or add
+`@theme "/path/to/vesper.rasi"` to your rofi configuration.
+
+## btop
+
+Copy [extra/btop/vesper.theme](extra/btop/vesper.theme) to
+`${XDG_CONFIG_HOME:-$HOME/.config}/btop/themes/` and select `vesper` under
+`Color theme` in btop's options.
+
 ## Regenerating themes
 
 After updating `colors.json`, run `bash scripts/generate.sh` to regenerate
-the Neovim palette and the Alacritty and Herdr themes.
+the Neovim palette and the Alacritty, Herdr, rofi, and btop themes.

@@ -5,6 +5,7 @@ local M = {}
 local groups = {
   (require("vesper.groups.core")),
   (require("vesper.groups.treesitter")),
+  (require("vesper.groups.oil")),
 }
 
 local terminal = {

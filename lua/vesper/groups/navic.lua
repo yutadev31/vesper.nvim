@@ -1,0 +1,33 @@
+local c = require("vesper.palette")
+
+return {
+  NavicText = { fg = c.fg0 },
+  NavicSeparator = { fg = c.fg2 },
+
+  NavicIconsFile = { fg = c.fg1 },
+  NavicIconsModule = { link = "@module" },
+  NavicIconsNamespace = { link = "@module" },
+  NavicIconsPackage = { link = "@module" },
+  NavicIconsClass = { link = "Type" },
+  NavicIconsMethod = { link = "Function" },
+  NavicIconsProperty = { link = "@variable.member" },
+  NavicIconsField = { link = "@variable.member" },
+  NavicIconsConstructor = { link = "@constructor" },
+  NavicIconsEnum = { link = "Type" },
+  NavicIconsInterface = { link = "Type" },
+  NavicIconsFunction = { link = "Function" },
+  NavicIconsVariable = { link = "Identifier" },
+  NavicIconsConstant = { link = "Constant" },
+  NavicIconsString = { link = "String" },
+  NavicIconsNumber = { link = "Number" },
+  NavicIconsBoolean = { link = "Boolean" },
+  NavicIconsArray = { link = "Type" },
+  NavicIconsObject = { link = "Type" },
+  NavicIconsKey = { link = "@variable.member" },
+  NavicIconsNull = { link = "Constant" },
+  NavicIconsEnumMember = { link = "Constant" },
+  NavicIconsStruct = { link = "Type" },
+  NavicIconsEvent = { link = "Special" },
+  NavicIconsOperator = { link = "Operator" },
+  NavicIconsTypeParameter = { link = "Type" },
+}

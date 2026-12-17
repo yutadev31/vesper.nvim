@@ -18,3 +18,16 @@
 | `yellow` | `#F9E2AF` | warning |
 | `orange` | `#FAB387` | strong warning / special |
 | `red` | `#F38BA8` | error |
+
+## Neovim
+
+Add this repository to Neovim's runtime path with your plugin manager, then put
+this in your `init.lua`:
+
+```lua
+vim.opt.termguicolors = true
+vim.cmd.colorscheme("vesper")
+```
+
+After updating `colors.json`, run `bash scripts/generate.sh` to regenerate both
+the Neovim palette and the Alacritty theme.

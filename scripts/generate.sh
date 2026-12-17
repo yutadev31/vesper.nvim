@@ -32,5 +32,9 @@ for generator in "${generators[@]}"; do
     target="${generator##*/generate_}"
     target="${target%.py}"
 
-    generate_theme "$generator" "$repo_dir/$target/vesper.toml"
+    if [[ "$target" == neovim ]]; then
+        generate_theme "$generator" "$repo_dir/lua/vesper/palette.lua"
+    else
+        generate_theme "$generator" "$repo_dir/$target/vesper.toml"
+    fi
 done
